@@ -1,0 +1,13 @@
+mido>=1.3
+python-rtmidi>=1.5
+numpy>=2.0
+pillow>=10.0
+
+# Importing sheet music
+music21>=9.0
+
+# Saving recordings as video / audio (.mp4, .mp3)
+av>=12.0
+
+# Better piano sound (also needs FluidSynth and a SoundFont in sound/, see README)
+pyfluidsynth>=1.3

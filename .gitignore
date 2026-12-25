@@ -1,0 +1,14 @@
+# Your own data: pieces, takes and practice history, and app settings
+recordings/
+app_settings.json
+
+# Sheet music files and Audiveris output
+sheet_music/
+
+# FluidSynth and the SoundFont (large, downloaded separately; see README)
+sound/
+
+# Python and editor files
+__pycache__/
+*.pyc
+.vscode/
